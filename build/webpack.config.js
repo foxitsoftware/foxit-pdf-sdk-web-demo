@@ -53,18 +53,6 @@ const exampleInfosArray = entries.map((it) => it.info);
 
 const distPath = path.resolve(__dirname, '../dist');
 const libPath = path.resolve(libraryModulePath, 'lib');
-const licenseKeyMap = {
-    cn:{
-        test: 'http://10.103.130.134:9999/FoxitPDFSDKForWeb_License/Demo-Test/license-key.js',
-        stg: 'https://cdn-sdk-test.fuxinsoft.cn/download/foxit-pdf-sdk-for-web/pcmobile/license-key.js',
-        prod: 'https://cdn-sdk.fuxinsoft.cn/download/foxit-pdf-sdk-for-web/license-key.js'
-    },
-    intl:{
-        test: 'http://10.103.130.134:9999/FoxitPDFSDKForWeb_License/Demo-Test/license-key.js',
-        stg: 'https://cdn-sdk.foxitsoftware.com/pdf-sdk/download/foxit-pdf-sdk-for-web/pcmobile/license-key.js',
-        prod: 'https://cdn-sdk.foxitsoftware.com/pdf-sdk/download/foxit-pdf-sdk-for-web/license-key.js'
-    }
-}
 
 module.exports = function (env, argv) {
     const mode = argv.mode;
@@ -86,12 +74,6 @@ module.exports = function (env, argv) {
                     filename: path.resolve(distPath, entry.dir, 'index.html'),
                     chunks: entry.htmlchunks,
                     info: entry.info,
-                    licensePathTestIntl: licenseKeyMap.intl.test,
-                    licensePathStgIntl: licenseKeyMap.intl.stg,
-                    licensePathProdIntl: licenseKeyMap.intl.prod,
-                    licensePathTestCn: licenseKeyMap.cn.test,
-                    licensePathStgCn: licenseKeyMap.cn.stg,
-                    licensePathProdCn: licenseKeyMap.cn.prod,
                     UIExtensionLib: '/lib/UIExtension.full.js',
                     PDFViewCtrlLib: '/lib/PDFViewCtrl.full.js'
                 });
@@ -129,6 +111,11 @@ module.exports = function (env, argv) {
                         {
                             from: path.resolve(__dirname, '../assets'),
                             to: path.resolve(distPath, 'assets'),
+                            force: true,
+                        },
+                        {
+                            from: path.resolve(__dirname, '../common/env.js'),
+                            to: path.resolve(distPath, 'assets/env.js'),
                             force: true,
                         }
                     ].concat(

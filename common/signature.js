@@ -1,4 +1,4 @@
-import {envConfig} from './util.js';
+import { envConfig } from './env.js';
 
 const envList = Object.values(envConfig).map(item=>Object.values(item)).flat();
 
@@ -6,7 +6,7 @@ function getBaseURL(){
     if(envList.includes(window.location.origin)){
         return window.location.origin;
     }
-    return envConfig.international.pro;
+    return envConfig.intl.prod;
 }
 
 function requestData(type, url, responseType, body){

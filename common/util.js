@@ -61,16 +61,3 @@ export function getClientY (event) {
       return event.clientY;
   }
 };
-
-export const envConfig = {
-    CN: {
-      test: "https://webviewer-demo-devcn.connectedpdf.com",
-      stg: "https://webviewer-demo-stgcn.connectedpdf.com",
-      pro: "https://webviewer-demo.fuxinsoft.cn",
-    },
-    international: {
-      test: "https://webviewer-demo-azk8s.foxitcloud.com",
-      stg: "https://webviewer-demo-stg.foxitcloud.com",
-      pro: "https://webviewer-demo.foxit.com",
-    },
-  };

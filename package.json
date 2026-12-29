@@ -80,7 +80,7 @@
                 "changeOrigin": true
             },
             "/collab": {
-                "target": "https://webviewer-examples.foxit.com",
+                "target": "https://webviewer-demo.foxit.com",
                 "changeOrigin": true,
                 "ws": true
             },

@@ -1,32 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <script>
-        const host = window.location.host;
-        const isInternalProd = host.indexOf('foxit.com') > -1;
-        const isInternalStg = host.indexOf('stg.foxitcloud.com') > -1;
-        const isTestIntl = host.indexOf('azk8s.foxitcloud.com') > -1;
-        const isCNProd = host.indexOf('fuxinsoft.cn') > -1;
-        const isCNStg = host.indexOf('stgcn.connectedpdf.com') > -1;
-        const isTestCn = host.indexOf('devcn.connectedpdf.com') > -1;
-        const isInIFrame = window.self !== window.top;
-    </script>
-    <!-- Google Tag Manager -->
-    <script>
-      (function (w, d, s, l, i) {
-        if(isInternalProd && !isInIFrame){
-            w[l] = w[l] || [];
-            w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
-            var f = d.getElementsByTagName(s)[0],
-              j = d.createElement(s),
-              dl = l != "dataLayer" ? "&l=" + l : "";
-            j.async = true;
-            j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
-            f.parentNode.insertBefore(j, f);
-        }
-      })(window, document, "script", "dataLayer", "GTM-T7ZBJN");
-    </script>
-    <!-- End Google Tag Manager -->
+    <script src="/assets/env.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport"
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
@@ -164,28 +139,6 @@
         </div>
     </div>
 
-    <script>
-        (function(){
-            let licensePath = '';
-            if (isInternalProd) {
-                licensePath = '<%=htmlWebpackPlugin.options.licensePathProdIntl%>';
-            } else if (isInternalStg) {
-                licensePath = '<%=htmlWebpackPlugin.options.licensePathStgIntl%>';
-            } else if (isTestIntl) {
-                licensePath = '<%=htmlWebpackPlugin.options.licensePathTestIntl%>';
-            } else if (isCNProd) {
-                licensePath = '<%=htmlWebpackPlugin.options.licensePathProdCn%>';
-            } else if (isCNStg) {
-                licensePath = '<%=htmlWebpackPlugin.options.licensePathStgCn%>';
-            } else if (isTestCn) {
-                licensePath = '<%=htmlWebpackPlugin.options.licensePathTestCn%>';
-            } else {
-                licensePath = '<%=htmlWebpackPlugin.options.licensePathTestCn%>';
-            }
-            const LICENSE_KEY_PATH = licensePath + '?' + Date.now().toString(16);
-            document.write('<script src="'+LICENSE_KEY_PATH+'"><\/script>');
-        })()
-    </script>
     <script src="<%=htmlWebpackPlugin.options.PDFViewCtrlLib%>"></script>
 </body>
 </html>
