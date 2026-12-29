@@ -3,6 +3,8 @@ import { useTranslation } from "react-i18next";
 import './OnlineMembers.less'
 import { Dropdown, Menu } from 'antd';
 import { randomHexColor } from '../../utils';
+// @ts-ignore
+import { getThemePrimary } from '../../../../common/theme';
 
 
 class OnlineMembers extends PureComponent<any, any> {
@@ -26,7 +28,7 @@ class OnlineMembers extends PureComponent<any, any> {
                     return (
                       <div className="online-drop-item" key={item.id}>
                         <div className="left-wrap">
-                          <div className="portrait" style={ item.id===user.id ? {background: "#9C35EE"} : { background: randomHexColor(item.id)} }>{item.userName.charAt(0).toUpperCase()}</div>
+                          <div className="portrait" style={ item.id===user.id ? {background: getThemePrimary("#9C35EE")} : { background: randomHexColor(item.id)} }>{item.userName.charAt(0).toUpperCase()}</div>
                           <div className="nickName" title={item.userName}>{item.userName}</div>
                         </div>
                         <div className="comment">{item.isAllowComment?t("Can Comment"):t("Can View")}</div>
@@ -53,7 +55,7 @@ class OnlineMembers extends PureComponent<any, any> {
             {
               displayMembers.map((item: any) => {
                 return (
-                  <div className="portrait" key={item.id} style={ item.id===user.id ? {background: "#9C35EE"} : { background: randomHexColor(item.id)} }>{item.userName.charAt(0).toUpperCase()}</div>)
+                  <div className="portrait" key={item.id} style={ item.id===user.id ? {background: getThemePrimary("#9C35EE")} : { background: randomHexColor(item.id)} }>{item.userName.charAt(0).toUpperCase()}</div>)
               })
             }
             {

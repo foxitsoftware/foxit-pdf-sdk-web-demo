@@ -27,6 +27,7 @@ import icon_word_32 from "assets/icon/file_word_32.svg";
 import icon_excel_32 from "assets/icon/file_excel_32.svg";
 import icon_ppt_32 from "assets/icon/file_ppt_32.svg";
 import dark_icon_save_26 from "assets/icon/dark_save_26.svg";
+import { isCNEnv } from "../../common/env.js";
 
 const { Meta } = Card;
 const baseUrl = serverUrl;
@@ -444,7 +445,7 @@ export default () => {
               maxCount={1}
               progress={{
                 strokeColor: {
-                  "0%": "#108ee9",
+                  "0%": isCNEnv ? "#cd1616" : "#108ee9",
                   "100%": "#87d068",
                 },
                 strokeWidth: 5,

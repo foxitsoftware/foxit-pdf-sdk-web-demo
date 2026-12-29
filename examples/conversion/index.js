@@ -1,7 +1,10 @@
 import * as React from 'react';
 import ReactDOM from 'react-dom';
 import '../../src/i18n/config'
+import { applyCNThemeClass } from '../../common/theme';
 import App from './App';
+
+applyCNThemeClass();
 
 const elm = document.createElement("div");
 elm.id = "root";

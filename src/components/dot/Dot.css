@@ -25,6 +25,14 @@
     opacity: 0.0
 }
 
+body.cn-theme .circle {
+    background-color: #cd1616;
+}
+
+body.cn-theme .ringring {
+    border-color: #cd1616;
+}
+
 @-webkit-keyframes pulsate {
     0% {-webkit-transform: scale(0.1, 0.1); opacity: 0.0;}
     50% {opacity: 1.0;}

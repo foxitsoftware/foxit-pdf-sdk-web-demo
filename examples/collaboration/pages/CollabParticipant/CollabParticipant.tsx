@@ -6,6 +6,9 @@ import { Collaboration } from '@foxitsoftware/web-collab-client'
 import { Member } from "../../types/index";
 import shareMembers from 'assets/icon/share-members.svg';
 import lockPermission from 'assets/icon/lock-permission-icon.svg';
+import lockPermissionCN from 'assets/icon/lock-permission-icon-cn.svg';
+// @ts-ignore
+import { pickCNAsset } from '../../../../common/theme';
 import { collabParticipantSteps, getQueryVariable, randomMockName, storageGetItem, storageRemoveItem, storageSetItem } from '../../utils';
 import copy from 'copy-to-clipboard';
 import { PUBLIC_PATH } from "../../config";
@@ -360,7 +363,7 @@ class CollabParticipant extends Component<any, IState> {
         {
           isShowNoPermissionPopup &&
           <div className="no-permission-wrap">
-            <img src={lockPermission} className="lockPermission-img" />
+            <img src={pickCNAsset(lockPermission, lockPermissionCN)} className="lockPermission-img" />
             <div className="lock-des">{t("Permission is required to view this file,")}<br />
               {t("Please log in to verify your permissions")}</div>
             <div className="lock-login-btn" onClick={this.toLogin.bind(this)}>{t("Login")}</div>

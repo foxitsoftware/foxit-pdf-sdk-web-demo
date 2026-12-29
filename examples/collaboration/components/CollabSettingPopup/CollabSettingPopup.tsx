@@ -6,6 +6,9 @@ import DropByIsPublicPermission from '../DropByIsPublicPermission/DropByIsPublic
 import Participants from '../Participants/Participants';
 import copyLink from 'assets/icon/copy-link.svg';
 import InviteIcon from 'assets/icon/invite-icon.svg';
+import InviteIconCN from 'assets/icon/invite-icon-cn.svg';
+// @ts-ignore
+import { pickCNAsset } from '../../../../common/theme';
 import DropByAnnotPermission from '../DropByAnnotPermission/DropByAnnotPermission';
 interface IProps {
   visible: boolean
@@ -48,7 +51,7 @@ class CollabSettingPopup extends PureComponent<IProps, IState> {
               setUserPermission={this.setUserPermission.bind(this)}
             />
             <div className="invite" onClick={() => this.props.inviteMemberPopup()}>
-            <img src={InviteIcon} />{t("Invite")}</div>
+            <img src={pickCNAsset(InviteIcon, InviteIconCN)} />{t("Invite")}</div>
           </div>
           <div className="footor-wrap">
             <div className="stop-collab" onClick={() => this.props.stopShare()}>{t("Stop share")}</div>

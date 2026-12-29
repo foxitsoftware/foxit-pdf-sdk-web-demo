@@ -1,4 +1,4 @@
-@primary-color: #923094;
+@primary-color: var(--theme-primary);
 .login-password-wrap{
   padding-left:24px;
   padding-bottom:84px;
@@ -35,8 +35,8 @@
     display: flex;
     justify-content: flex-end;
     .to-login{
-      background-color: @primary-color;
-      border-color: @primary-color;
+      background-color: var(--theme-primary);
+      border-color: var(--theme-primary);
       box-shadow: 0 0.125rem 0.1875rem rgb(0 0 0 / 15%);
       color: #fff;
       width:84px;
@@ -59,8 +59,8 @@
       font-size: 15px;
     }
     .cancel-btn:hover{
-      border-color: @primary-color;
-      color:@primary-color;
+      border-color: var(--theme-primary);
+      color:var(--theme-primary);
     }
   }
 

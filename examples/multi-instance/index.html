@@ -2,6 +2,13 @@
 <html lang="en">
 <head>
     <script src="/assets/env.js"></script>
+    <script>
+        if (window.isCNEnv) {
+            document.addEventListener("DOMContentLoaded", function () {
+                document.body.classList.add("cn-theme");
+            });
+        }
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport"
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
@@ -61,6 +68,9 @@
             line-height: 2rem;
             padding: 0 1rem;
             white-space: nowrap;
+        }
+        body.cn-theme .fv__viewer-file-btn {
+            background-color: #cd1616;
         }
         .fv__viewer-file-name {
             margin-left: 1em;

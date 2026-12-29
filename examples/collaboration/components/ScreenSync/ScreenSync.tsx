@@ -16,6 +16,8 @@ import { PUBLIC_PATH } from '../../config';
 import MemberInfo from './MemberInfo';
 import InviteNotify from './InviteNotify';
 import { useCurrentUser } from '../../context/user';
+// @ts-ignore
+import { getThemePrimary } from '../../../../common/theme';
 
 export default (props) => {
   const { t } = useTranslation('translation', {keyPrefix: 'Collaboration'});
@@ -403,7 +405,7 @@ export default (props) => {
             background:
               leader.id !== currentUser!.id
                 ? randomHexColor(leader.id)
-                : '#923094',
+                : getThemePrimary('#923094'),
           }}
         >
           <div className="tip-des">{screenSyncTip}</div>

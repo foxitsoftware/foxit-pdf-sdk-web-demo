@@ -4,6 +4,9 @@ import './DropByAnnotPermission.less';
 import { Menu, Dropdown } from 'antd';
 import bottomArrow from 'assets/icon/bottom-arrow.svg';
 import checkIcon from 'assets/icon/check-icon.svg';
+import checkIconCN from 'assets/icon/check-icon-cn.svg';
+// @ts-ignore
+import { pickCNAsset } from '../../../../common/theme';
 import { PermissionContext } from '../../context';
 interface IState {
   isComment: string
@@ -44,7 +47,7 @@ class DropByAnnotPermission extends PureComponent<any, IState> {
               <div className={isParticipantsUse?"annot-drop-title drop-item annot-participants-drop-title":"annot-drop-title drop-item"}>
                 {t("Can Comment")}
                 {
-                  isComment === "Comment" && <img className={isParticipantsUse?"annot-arrow-icon annot-participants-check-icon":"annot-arrow-icon"} src={checkIcon} />
+                  isComment === "Comment" && <img className={isParticipantsUse?"annot-arrow-icon annot-participants-check-icon":"annot-arrow-icon"} src={pickCNAsset(checkIcon, checkIconCN)} />
                 }
 
               </div>
@@ -56,7 +59,7 @@ class DropByAnnotPermission extends PureComponent<any, IState> {
               <div className={isParticipantsUse?"annot-drop-title drop-item annot-participants-drop-title":"annot-drop-title drop-item"}>
                 {t("Can View")}
                 {
-                  isComment === "View" && <img className={isParticipantsUse?"annot-arrow-icon annot-participants-check-icon":"annot-arrow-icon"} src={checkIcon} />
+                  isComment === "View" && <img className={isParticipantsUse?"annot-arrow-icon annot-participants-check-icon":"annot-arrow-icon"} src={pickCNAsset(checkIcon, checkIconCN)} />
                 }
               </div>
             ),

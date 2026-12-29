@@ -8,6 +8,8 @@ import { message, notification } from 'antd';
 import { lang } from '../../locales';
 import { useIsLoading } from '../../context/isLoading';
 import { initSignatureHandlers } from '../../common/signature';
+// @ts-ignore
+import { applyCNThemeColor } from '../../../../common/theme';
 import {
   collabToolbarConfiguration,
   fragmentsConfiguration,
@@ -102,6 +104,7 @@ export default (props: IProps) => {
         ? libPath + 'uix-addons/allInOne.mobile.js'
         : libPath + 'uix-addons/allInOne.js',
     });
+    applyCNThemeColor();
     await collabToolbarConfiguration(pdfui, UIExtension);
     await addUIEventListener(pdfui);
     initSignatureHandlers(pdfui);

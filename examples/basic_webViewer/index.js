@@ -1,6 +1,7 @@
 import * as PDFViewCtrl from "PDFViewCtrl";
 import "@foxitsoftware/foxit-pdf-sdk-for-web-library/lib/PDFViewCtrl.css";
 import { createPdfViewerShadowMount } from "../../common/pdfViewShadowMount";
+import { applyCNThemeColor } from "../../common/theme";
 
 const libPath = "/lib/";
 const { mountEl, containerRoot } = createPdfViewerShadowMount(
@@ -22,6 +23,7 @@ const pdfViewer = new PDFViewCtrl.PDFViewer({
     },
 });
 pdfViewer.init(mountEl);
+applyCNThemeColor();
 window.pdfViewer = pdfViewer;
 
 window.addEventListener(

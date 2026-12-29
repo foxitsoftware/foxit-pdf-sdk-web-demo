@@ -1,11 +1,27 @@
-$primary-bd-color: #923094;
-$primary-bg-color: #923094;
+:root {
+    --oc-primary: #923094;
+    --oc-primary-hover: #7E0681;
+    --oc-primary-active: rgba(126, 6, 129, 0.5);
+    --oc-slider: #e2a1e6;
+    --oc-selected: #f7dbf8;
+}
+
+body.cn-theme {
+    --oc-primary: #cd1616;
+    --oc-primary-hover: #a81212;
+    --oc-primary-active: rgba(168, 18, 18, 0.5);
+    --oc-slider: #e8a0a0;
+    --oc-selected: #f8dede;
+}
+
+$primary-bd-color: var(--oc-primary);
+$primary-bg-color: var(--oc-primary);
 $primary-color: white;
-$primary-hover-bd-color: #7E0681;
-$primary-hover-bg-color: #7E0681;
+$primary-hover-bd-color: var(--oc-primary-hover);
+$primary-hover-bg-color: var(--oc-primary-hover);
 $primary-hover-color: white;
-$primary-active-bd-color: rgba(126, 6, 129, 0.5);
-$primary-active-bg-color: rgba(126, 6, 129, 0.5);
+$primary-active-bd-color: var(--oc-primary-active);
+$primary-active-bg-color: var(--oc-primary-active);
 $primary-active-color: white;
 $primary-active-opacity: 0.5;
 
@@ -13,9 +29,9 @@ $default-bd-color: #D1D1D1;
 $default-bg-color: white;
 $default-color: #333;
 
-$default-hover-bd-color: #7E0681;
+$default-hover-bd-color: var(--oc-primary-hover);
 $default-hover-bg-color: white;
-$default-hover-color: #7E0681;
+$default-hover-color: var(--oc-primary-hover);
 
 $default-active-bd-color: $default-hover-bd-color;
 $default-active-bg-color: $default-hover-bg-color;

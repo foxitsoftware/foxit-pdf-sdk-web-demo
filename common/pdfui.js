@@ -3,6 +3,7 @@ import "@foxitsoftware/foxit-pdf-sdk-for-web-library/lib/UIExtension.css";
 import "./pdfui.less";
 import { initSignatureHandlers } from './signature';
 import {deepCloneAssign} from './util';
+import { applyCNThemeColor } from './theme';
 
 let currentLanguage = navigator.language || 'en-US';
 const getMessage = (event) => {
@@ -65,6 +66,7 @@ export function createPDFUI(options) {
     uiOptions
   );
   window.pdfui = pdfui;
+  applyCNThemeColor();
 
   pdfui.addUIEventListener("fullscreenchange", function (isFullscreen) {
     if (isFullscreen) {

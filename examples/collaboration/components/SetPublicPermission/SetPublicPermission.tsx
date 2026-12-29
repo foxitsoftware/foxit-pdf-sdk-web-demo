@@ -4,6 +4,9 @@ import { useTranslation } from "react-i18next";
 import { Menu, Dropdown } from 'antd';
 import bottomArrow from 'assets/icon/bottom-arrow.svg';
 import checkIcon from 'assets/icon/check-icon.svg';
+import checkIconCN from 'assets/icon/check-icon-cn.svg';
+// @ts-ignore
+import { pickCNAsset } from '../../../../common/theme';
 import lockIcon from 'assets/icon/lock-icon.svg';
 import unlockIcon from 'assets/icon/unlock-icon.svg';
 
@@ -22,7 +25,7 @@ export default (props) => {
               {t("Only people invited to this file")}
               <img className="permission-icon" src={lockIcon} />
               {
-                props.isPublic === "NoAnyone" && <img className="arrow-icon" src={checkIcon} />
+                props.isPublic === "NoAnyone" && <img className="arrow-icon" src={pickCNAsset(checkIcon, checkIconCN)} />
               }
 
             </div>
@@ -35,7 +38,7 @@ export default (props) => {
               {t("Anyone with the link")}
               <img className="permission-icon" src={unlockIcon} />
               {
-                props.isPublic === "Anyone" && <img className="arrow-icon" src={checkIcon} />
+                props.isPublic === "Anyone" && <img className="arrow-icon" src={pickCNAsset(checkIcon, checkIconCN)} />
               }
             </div>
           ),

@@ -78,6 +78,10 @@
     cursor: pointer;
 }
 
+body.cn-theme .buttonFunc {
+    background: #cd1616;
+}
+
 .top, .top-custom {
     transform:translateY(50%) rotate(45deg);
 }

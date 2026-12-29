@@ -4,6 +4,9 @@ import './ParticipantModal.less';
 import { Modal, Input, Button, message } from 'antd';
 import { lang } from '../../locales';
 import lockPermissionIcon from 'assets/icon/lock-permission-icon.svg';
+import lockPermissionIconCN from 'assets/icon/lock-permission-icon-cn.svg';
+// @ts-ignore
+import { pickCNAsset } from '../../../../common/theme';
 import { storageSetItem } from '../../utils/utils';
 
 export default (props) => {
@@ -85,7 +88,7 @@ export default (props) => {
       )}
       {props.isShowNoPermissionPopup && (
         <div className="no-permission-wrap">
-          <img src={lockPermissionIcon} className="lockPermission-img" />
+          <img src={pickCNAsset(lockPermissionIcon, lockPermissionIconCN)} className="lockPermission-img" />
           <div className="lock-des">
             {t("Permission is required to view this file,")}
             <br />

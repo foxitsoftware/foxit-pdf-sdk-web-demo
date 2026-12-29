@@ -31,7 +31,7 @@
 .fx_oc-top-header {
     height: 40px;
     line-height: 40px;
-    background-color: #923094;
+    background-color: var(--oc-primary);
     display: flex;
     align-items: center;
 
@@ -56,7 +56,7 @@
         border-width: 1px;
         border-color: #707070;
         &:focus {
-            border-color: #e2a1e6;
+            border-color: var(--oc-slider);
         }
     }
     &.ant-slider-with-marks {
@@ -65,7 +65,7 @@
     &,
     &:hover {
         .ant-slider-track {
-            background-color: #e2a1e6;
+            background-color: var(--oc-slider);
         }
         .ant-slider-rail {
             background-color: #E1E1E1;
@@ -92,7 +92,7 @@
     box-shadow: none;
 }
 .ant-select-item-option-selected:not(.ant-select-item-option-disabled) {
-    background-color: #f7dbf8;
+    background-color: var(--oc-selected);
 }
 
 .fx_oc-modal {

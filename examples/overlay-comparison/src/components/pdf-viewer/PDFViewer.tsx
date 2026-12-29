@@ -7,6 +7,8 @@ import { useSyncPage } from '../../common/useSyncPage';
 import { usePDFViewerEffect } from '../../common/usePDFViewerEffect';
 import { OverlayComparisonViewMode } from '../../extensions/OverlayComparisonViewMode';
 import { useOCViewMode } from '../../common/useOCViewMode';
+// @ts-ignore
+import { applyCNThemeColor } from '../../../../../common/theme';
 
 let viewerCount = 0;
 
@@ -51,6 +53,7 @@ function PDFViewerRender(props: Record<string, any>, ref: ForwardedRef<PDFViewer
             defaultViewMode: OverlayComparisonViewMode.getName()
         });
         pdfViewer.init(element);
+        applyCNThemeColor();
         pdfViewerRef.current = pdfViewer;
 
         if(process.env.NODE_ENV === 'development') {

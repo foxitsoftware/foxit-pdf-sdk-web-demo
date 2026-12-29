@@ -4,6 +4,9 @@ import { useTranslation } from "react-i18next";
 import { Menu, Dropdown } from 'antd';
 import bottomArrow from 'assets/icon/bottom-arrow.svg';
 import checkIcon from 'assets/icon/check-icon.svg';
+import checkIconCN from 'assets/icon/check-icon-cn.svg';
+// @ts-ignore
+import { pickCNAsset } from '../../../../common/theme';
 
 export default  (props) => {
   const { t } = useTranslation('translation', {keyPrefix: 'Collaboration'});
@@ -17,7 +20,7 @@ export default  (props) => {
             <div className={props.isParticipantsUse?"annot-drop-title drop-item annot-participants-drop-title":"annot-drop-title drop-item"}>
               {t("Can Comment")}
               {
-                props.isComment === "Comment" && <img className={props.isParticipantsUse?"annot-arrow-icon annot-participants-check-icon":"annot-arrow-icon"} src={checkIcon} />
+                props.isComment === "Comment" && <img className={props.isParticipantsUse?"annot-arrow-icon annot-participants-check-icon":"annot-arrow-icon"} src={pickCNAsset(checkIcon, checkIconCN)} />
               }
 
             </div>
@@ -29,7 +32,7 @@ export default  (props) => {
             <div className={props.isParticipantsUse?"annot-drop-title drop-item annot-participants-drop-title":"annot-drop-title drop-item"}>
               {t("Can View")}
               {
-                props.isComment === "View" && <img className={props.isParticipantsUse?"annot-arrow-icon annot-participants-check-icon":"annot-arrow-icon"} src={checkIcon} />
+                props.isComment === "View" && <img className={props.isParticipantsUse?"annot-arrow-icon annot-participants-check-icon":"annot-arrow-icon"} src={pickCNAsset(checkIcon, checkIconCN)} />
               }
             </div>
           ),

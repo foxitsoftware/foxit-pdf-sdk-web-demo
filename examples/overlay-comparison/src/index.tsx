@@ -4,6 +4,10 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 import '../../../src/i18n/config'
+// @ts-ignore
+import { applyCNThemeColor } from '../../../common/theme';
+
+applyCNThemeColor();
 
 
 // const root = ReactDOM.createRoot(

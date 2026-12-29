@@ -4,6 +4,9 @@ import './DropByIsPublicPermission.less';
 import { Menu, Dropdown } from 'antd';
 import bottomArrow from 'assets/icon/bottom-arrow.svg';
 import checkIcon from 'assets/icon/check-icon.svg';
+import checkIconCN from 'assets/icon/check-icon-cn.svg';
+// @ts-ignore
+import { pickCNAsset } from '../../../../common/theme';
 import lockIcon from 'assets/icon/lock-icon.svg';
 import unlockIcon from 'assets/icon/unlock-icon.svg';
 import { PermissionContext } from '../../context';
@@ -37,7 +40,7 @@ class DropByIsPublicPermission extends PureComponent<any, IState> {
                 {t("Only people invited to this file")}
                 <img className="permission-icon" src={lockIcon} />
                 {
-                  isPublic === "NoAnyone" && <img className="arrow-icon" src={checkIcon} />
+                  isPublic === "NoAnyone" && <img className="arrow-icon" src={pickCNAsset(checkIcon, checkIconCN)} />
                 }
 
               </div>
@@ -50,7 +53,7 @@ class DropByIsPublicPermission extends PureComponent<any, IState> {
                 {t("Anyone with the link")}
                 <img className="permission-icon" src={unlockIcon} />
                 {
-                  isPublic === "Anyone" && <img className="arrow-icon" src={checkIcon} />
+                  isPublic === "Anyone" && <img className="arrow-icon" src={pickCNAsset(checkIcon, checkIconCN)} />
                 }
               </div>
             ),

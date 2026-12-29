@@ -14,6 +14,8 @@ import { useOCViewMode } from '../../common/useOCViewMode';
 import { ViewerOperationDataContext } from '../../contexts/ViewerOperationDataContext';
 import { useContextRef } from '../../common/useContextRef';
 import { useComparisonOptions } from '../../common/useComparisonOptions';
+// @ts-ignore
+import { applyCNThemeColor } from '../../../../../common/theme';
 
 interface DiffResultImageData {
     buffer: ArrayBuffer;
@@ -93,6 +95,7 @@ function PDFViewerRender(props: Record<string, any>, ref: ForwardedRef<PDFViewer
             defaultViewMode: OverlayComparisonViewMode.getName()
         });
         pdfViewer.init(element);
+        applyCNThemeColor();
         pdfViewerRef.current = pdfViewer;
 
         if(process.env.NODE_ENV === 'development') {

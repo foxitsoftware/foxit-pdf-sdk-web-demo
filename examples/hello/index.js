@@ -2,6 +2,7 @@ import * as UIExtension from "UIExtension";
 import "@foxitsoftware/foxit-pdf-sdk-for-web-library/lib/UIExtension.css";
 import '../../common/pdfui.less';
 import { initSignatureHandlers } from '../../common/signature';
+import { applyCNThemeColor } from '../../common/theme';
 
 let currentLanguage = navigator.language || 'en-US';
 const getMessage = (event) => {
@@ -55,6 +56,7 @@ const pdfui = new PDFUI({
     : 'uix-addons/allInOne.js'),
 });
 window.pdfui = pdfui;
+applyCNThemeColor();
 pdfui.openPDFByHttpRangeRequest(
   {
     range: {

@@ -1,4 +1,4 @@
-@primary-color: #923094;
+@primary-color: var(--theme-primary);
 .online-list-wrap{
   margin-right:10px;
   display: flex;
@@ -6,7 +6,7 @@
 .portrait{
   width: 26px;
   height: 26px;
-  background: @primary-color;
+  background: var(--theme-primary);
   border-radius: 50px;
   margin-right:4px;
   color:#fff;
@@ -58,17 +58,17 @@
 }
 .follower-num{
   font-family: 'Open Sans';
-  color: @primary-color;
+  color: var(--theme-primary);
   margin-left:8px;
 }
 .currentName{
-  color:#F58220;
+  color:var(--theme-orange);
   font-weight: 600;
 }
 .leader-wait{
   display: flex;
   padding:10px;
-  background: @primary-color;
+  background: var(--theme-primary);
   border-radius: 4px;
   position: fixed;
   z-index: 1021;
@@ -78,7 +78,7 @@
 }
 .leader-invite-wrap{
   display: flex;
-  background: @primary-color;
+  background: var(--theme-primary);
   border-radius: 4px;
 }
 .tip-des{
@@ -98,7 +98,7 @@
   z-index: 1022 !important;
 }
 .request-wrap{
-  background: @primary-color;
+  background: var(--theme-primary);
   padding:10px;
   width:100%;
   padding: 5px 10px 10px 10px;

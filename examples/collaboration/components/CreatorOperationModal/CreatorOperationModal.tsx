@@ -4,6 +4,9 @@ import { useTranslation } from "react-i18next";
 import {lang} from '../../locales';
 import { useIsLoading } from '../../context/isLoading';
 import InviteIcon from 'assets/icon/invite-icon.svg';
+import InviteIconCN from 'assets/icon/invite-icon-cn.svg';
+// @ts-ignore
+import { pickCNAsset } from '../../../../common/theme';
 import './CreatorOperationModal.less';
 import shareMembers from 'assets/icon/share-members.svg';
 import copyLinkIcon from 'assets/icon/copy-link.svg';
@@ -113,7 +116,7 @@ export default (props) => {
               collaborationMembers={props.collaborationMembers}
           />
           <div className="invite" onClick={() => setInvitePopup(true)}>
-          <img src={InviteIcon} />{t("Invite")}</div>
+          <img src={pickCNAsset(InviteIcon, InviteIconCN)} />{t("Invite")}</div>
         </div>
         <div className="creator-operation-footor">
           <div className="stop-collab" onClick={()=>setShowStopCollabPopup(true)}>{t("Stop share")}</div>

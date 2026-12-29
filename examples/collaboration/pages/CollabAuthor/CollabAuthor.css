@@ -54,7 +54,7 @@
 .right-wrap .user{
   width:24px;
   height:24px;
-  background: #9C35EE;
+  background: var(--theme-accent);
   border-radius: 50px;
   font-family: 'Poppins';
   font-style: normal;

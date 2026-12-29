@@ -1,6 +1,7 @@
 import * as PDFViewCtrl from "PDFViewCtrl";
 import "@foxitsoftware/foxit-pdf-sdk-for-web-library/lib/PDFViewCtrl.css";
 import { createPdfViewerShadowMount } from "../../common/pdfViewShadowMount";
+import { applyCNThemeColor } from "../../common/theme";
 import enUS from "../../src/i18n/locales/en-US.json";
 import zhCN from"../../src/i18n/locales/zh-CN.json";
 import zhTW from "../../src/i18n/locales/zh-TW.json";
@@ -123,6 +124,7 @@ const getMessage = (event) => {
     }
 };
 
+applyCNThemeColor();
 window.addEventListener('DOMContentLoaded', e => replaceI18nStrings());
 window.addEventListener("message", getMessage, false);
 window.top?.postMessage('ready', {
