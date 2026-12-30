@@ -3,14 +3,16 @@ import { lang } from '../locales';
 import collaborationToolbar from '../components/PDFViewer/CollabToobar/CollaborationToolbar.art';
 import {UserId} from "../types";
 import { getQueryVariable, randomHexColor, storageGetItem, storageRemoveItem, storageSetItem } from './utils';
+// @ts-ignore
+import { pickCNPdf } from '../../../common/theme';
 export let localDocList = [
   {
-    name: 'FoxitPDFSDKforWeb_DemoGuide.pdf',
-    path: `${window.origin}/assets/FoxitPDFSDKforWeb_DemoGuide.pdf`,
+    name: pickCNPdf('FoxitPDFSDKforWeb_DemoGuide.pdf'),
+    path: pickCNPdf(`${window.origin}/assets/FoxitPDFSDKforWeb_DemoGuide.pdf`),
   },
   {
-    name: 'Foxit_One_Pager.pdf',
-    path: `${window.origin}/assets/Foxit_One_Pager.pdf`,
+    name: pickCNPdf('Foxit_One_Pager.pdf'),
+    path: pickCNPdf(`${window.origin}/assets/Foxit_One_Pager.pdf`),
   },
 ];
 

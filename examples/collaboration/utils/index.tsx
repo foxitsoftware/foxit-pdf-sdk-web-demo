@@ -1,4 +1,6 @@
 import { PUBLIC_PATH } from "../config";
+// @ts-ignore
+import { pickCNPdf } from '../../../common/theme';
 
 //@ts-nocheck
 export function getQueryVariable(variable: string) {
@@ -17,11 +19,11 @@ export function getQueryVariable(variable: string) {
 export let localDocList = [
   {
     name: "FoxitPDFSDKforWeb.pdf",
-    path: `${window.origin}/assets/FoxitPDFSDKforWeb_DemoGuide.pdf`
+    path: pickCNPdf(`${window.origin}/assets/FoxitPDFSDKforWeb_DemoGuide.pdf`)
   },
   {
     name: "Foxit One Pager.pdf",
-    path: `${window.origin}/assets/Foxit_One_Pager.pdf`
+    path: pickCNPdf(`${window.origin}/assets/Foxit_One_Pager.pdf`)
   }
 ]
 

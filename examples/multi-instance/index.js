@@ -1,7 +1,7 @@
 import * as PDFViewCtrl from "PDFViewCtrl";
 import "@foxitsoftware/foxit-pdf-sdk-for-web-library/lib/PDFViewCtrl.css";
 import { createPdfViewerShadowMount } from "../../common/pdfViewShadowMount";
-import { applyCNThemeColor } from "../../common/theme";
+import { applyCNThemeColor, pickCNPdf } from "../../common/theme";
 import enUS from "../../src/i18n/locales/en-US.json";
 import zhCN from"../../src/i18n/locales/zh-CN.json";
 import zhTW from "../../src/i18n/locales/zh-TW.json";
@@ -79,10 +79,10 @@ function reopenPDF (viewer, ex, options, eFileName) {
 
 var pdfViewer0 = createPDFViewer('pdf-app-0', {
         range: {
-            url: "/assets/1-feature-example_default-setup.pdf",
+            url: pickCNPdf("/assets/1-feature-example_default-setup.pdf"),
         },
     },
-    { fileName: "1-feature-example_default-setup.pdf" }
+    { fileName: pickCNPdf("1-feature-example_default-setup.pdf") }
 )
 var pdfViewer1 = createPDFViewer('pdf-app-1', {
         range: {

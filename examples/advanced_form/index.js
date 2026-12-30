@@ -1,5 +1,6 @@
 import "@foxitsoftware/foxit-pdf-sdk-for-web-library/lib/UIExtension.css";
 import { createPDFUI } from '../../common/pdfui';
+import { pickCNPdf } from '../../common/theme';
 
 const pdfui = createPDFUI({});
 
@@ -21,8 +22,8 @@ export function exportData() {
 pdfui.openPDFByHttpRangeRequest(
   {
     range: {
-      url: "/assets/Advanced_form.pdf?",
+      url: pickCNPdf("/assets/Advanced_form.pdf?"),
     },
   },
-  { fileName: "Advanced_form.pdf" }
+  { fileName: pickCNPdf("Advanced_form.pdf") }
 );

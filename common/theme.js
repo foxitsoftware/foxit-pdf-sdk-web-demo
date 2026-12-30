@@ -58,3 +58,10 @@ export function getThemePrimary(intlColor) {
 export function pickCNAsset(intlAsset, cnAsset) {
     return isCNEnv ? cnAsset : intlAsset;
 }
+
+export function pickCNPdf(pdfPath) {
+    if (!isCNEnv || !pdfPath) {
+        return pdfPath;
+    }
+    return String(pdfPath).replace(/\.pdf(\?.*)?$/i, '-cn.pdf$1');
+}

@@ -2,7 +2,7 @@ import * as UIExtension from "UIExtension";
 import "@foxitsoftware/foxit-pdf-sdk-for-web-library/lib/UIExtension.css";
 import '../../common/pdfui.less';
 import { initSignatureHandlers } from '../../common/signature';
-import { applyCNThemeColor } from '../../common/theme';
+import { applyCNThemeColor, pickCNPdf } from '../../common/theme';
 
 let currentLanguage = navigator.language || 'en-US';
 const getMessage = (event) => {
@@ -60,10 +60,10 @@ applyCNThemeColor();
 pdfui.openPDFByHttpRangeRequest(
   {
     range: {
-      url: "/assets/1-feature-example_default-setup.pdf",
+      url: pickCNPdf("/assets/1-feature-example_default-setup.pdf"),
     },
   },
-  { fileName: "1-feature-example_default-setup.pdf" }
+  { fileName: pickCNPdf("1-feature-example_default-setup.pdf") }
 );  
 
 if(!isMobile){
